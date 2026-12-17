@@ -1,0 +1,83 @@
+main { max-width: 720px; margin: 6vh auto; padding: 0 18px }
+header, .timer, .themes { display: flex; align-items: center; gap: 12px }
+header { justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap }
+h1 { font-size: 28px; letter-spacing: -.7px }
+h2, label { font-size: 17px; font-weight: 650 }
+section, article {
+  border-radius: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 4px 16px #27478008;
+}
+section { background: white; border: 1px solid #dce3ed; padding: 24px }
+.themes { margin: 12px 0 22px }
+.themes button { flex: 1; height: 54px }
+.themes span { font-size: 22px }
+[aria-pressed=true] {
+  background: #edf4ff;
+  color: #2555b4;
+  border-color: #396dd1;
+  box-shadow: inset 0 0 0 1px #396dd1;
+}
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 100px;
+  resize: vertical;
+  padding: 12px 14px;
+  line-height: 1.5;
+  margin-top: 10px;
+  border: 1px solid #ccd7e6;
+  border-radius: 10px;
+}
+.random, .back { border: none; background: transparent; padding: 10px 0; font-size: 14px }
+.random, .back, header button, .timer svg, output { color: #315eb7 }
+.primary { width: 100%; background: #3465c5; color: white; border: none; margin-top: 10px; height: 46px; font-size: 16px }
+.primary:hover { background: #234fa8 }
+.primary span { font-size: 20px }
+.timer { flex-wrap: wrap; padding-block: 18px }
+output { margin-right: auto; font-size: 23px; font-weight: 700; font-variant-numeric: tabular-nums }
+.timer button:first-of-type { background: #ebf2ff; color: #2555b4; border-color: transparent }
+.timer button:hover { border-color: #3561bc }
+article {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  color: white;
+  background: linear-gradient(#133568, #4887c9 72%, #bfe7ff);
+  text-align: center;
+  padding: 65px 12% 165px;
+  scroll-margin-top: 20px;
+}
+article::before, article::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url('./winter.svg') center bottom / 100% auto no-repeat;
+}
+article::after {
+  background: url('./snow.svg') center top / 190px;
+  mask-image: linear-gradient(to right, black, #0003 25% 75%, black);
+}
+article h2 { font: italic bold clamp(30px, 7vw, 52px) Georgia, serif; color: #fff3cc }
+article p { margin-top: 16px; font-size: 19px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere }
+[data-theme="Ёлка"] { background: linear-gradient(#053c40, #258374) }
+[data-theme="Ёлка"]::before { filter: hue-rotate(-48deg) }
+[data-theme="Ёлка"]::after { background: url('./tree.svg') center bottom / 132px no-repeat; mask-image: none }
+[data-theme="Мороз"] { background: linear-gradient(#392c76, #af90dc) }
+[data-theme="Мороз"]::before { filter: hue-rotate(45deg) }
+[data-theme="Мороз"]::after { transform: rotate(180deg); background-size: 310px }
+.back { margin: auto }
+@media (max-width: 620px) {
+  main { margin: 24px auto }
+  section { padding: 16px }
+  .themes { gap: 6px }
+  .themes button { flex-direction: column; padding: 4px; height: 68px; gap: 3px; font-size: 13px }
+  .timer { gap: 8px }
+  .timer button { flex: 1 1 42% }
+  output { margin-left: auto; margin-right: 0 }
+  article { padding: 42px 7% 140px }
+  article p { font-size: 16px }
+  .random { font-size: 13px; text-align: left }
+  .random svg { flex-shrink: 0 }
+}

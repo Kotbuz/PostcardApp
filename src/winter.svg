@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 180">
+  <defs>
+    <g id="pine">
+      <path fill="currentColor" d="M0 0l-15 38 7-3-16 32 12-4-21 35h66L12 63l12 4L8 35l7 3Z"/>
+      <path fill="#d7efff" d="M0 0l-11 29 11-7 9 2ZM-7 36l-11 21 17-11 13 3-10-10ZM-12 64l-15 25L0 71l18 4-7-11-11-5Z"/>
+    </g>
+    <g id="grove">
+      <use href="#pine" transform="translate(0 26) scale(.8)"/>
+      <use href="#pine" x="35"/>
+      <use href="#pine" transform="translate(70 42) scale(.6)"/>
+    </g>
+  </defs>
+  <path fill="#90bee8" d="M0 47Q170 130 359 93T700 52V180H0"/>
+  <g color="#4876ab" transform="translate(0 25) scale(.7)">
+    <use href="#grove" x="80"/><use href="#grove" x="202" y="23"/>
+    <use href="#grove" x="630" y="18"/><use href="#grove" x="744"/><use href="#grove" x="860"/>
+  </g>
+  <path fill="#c6e4ff" d="M0 83Q190 70 385 124L700 80V180H0"/>
+  <g transform="translate(164 61)">
+    <path fill="#233e69" d="M0 30L30 0H82L112 30V61H0Z"/>
+    <path fill="#385987" d="M0 30L30 0L60 30V61H0Z"/>
+    <path fill="#fff" d="M-9 31L26-4H86L120 31H57L29 6 3 31Z"/>
+    <path fill="#ffdb88" d="M18 32h10v10H18zm13 0h10v10H31zM18 45h10v10H18zm13 0h10v10H31zM72 38h9v13h-9zm17 0h9v13h-9z"/>
+  </g>
+  <path fill="#ecf8ff" d="M0 144Q205 127 402 105T700 76V180H0"/>
+  <g color="#163767">
+    <use href="#grove" transform="translate(2 2) scale(1.45)"/>
+    <use href="#grove" transform="translate(590 0) scale(1.6)"/>
+  </g>
+  <path fill="white" d="M0 134Q130 113 364 155Q580 113 700 146V180H0"/>
+</svg>
